@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1180" viewBox="0 0 1440 1180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F8FF"/><stop offset=".55" stop-color="#E4F0FF"/><stop offset="1" stop-color="#A9D2FF"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#158CFF"/><stop offset="1" stop-color="#1767E8"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4CCEFF"/><stop offset="1" stop-color="#2D8BFF"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".04"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#050616" flood-opacity=".35"/></filter>
+    <style>.cn{font-family:'PingFang SC','Noto Sans SC',sans-serif}.en{font-family:Arial,sans-serif}.white{fill:#0A3978}.muted{fill:#5578A7}.violet{fill:#1767E8}.cyan{fill:#0D99E9}.bold{font-weight:600}.tiny{font-size:10px;letter-spacing:2px}.body{font-size:13px}.h1{font-size:50px;font-weight:700}.h2{font-size:24px;font-weight:600}.h3{font-size:18px;font-weight:600}</style>
+  </defs>
+  <rect width="1440" height="1180" fill="url(#bg)"/>
+  <circle cx="1250" cy="60" r="280" fill="#5AA5FF" opacity=".15"/><circle cx="90" cy="1000" r="330" fill="#79C9FF" opacity=".10"/>
+  <path d="M1100 0L1440 0L1440 345Z" fill="#58A4FF" opacity=".09"/><path d="M0 940L250 1180H0Z" fill="#4CCEFF" opacity=".08"/>
+
+  <g id="Header">
+    <rect x="78" y="68" width="12" height="12" rx="3" fill="#70F0E2"/><text x="106" y="79" class="en cyan tiny">HOTEL VOICE MANAGEMENT</text>
+    <text x="78" y="150" class="cn white h1">吐槽码</text><text x="78" y="194" class="cn muted" font-size="18">一码连接住客声音与门店增长</text>
+    <rect x="1080" y="80" width="280" height="82" rx="18" fill="#FFFFFF" fill-opacity=".52" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="1108" y="111" class="cn muted" font-size="11">品牌口碑健康度</text><text x="1108" y="145" class="en white bold" font-size="30">92.4</text><text x="1200" y="143" class="en cyan" font-size="12">↑ 12.8%</text><rect x="1282" y="104" width="50" height="32" rx="16" fill="#70F0E2" fill-opacity=".16"/><text x="1307" y="126" text-anchor="middle" class="cn cyan bold" font-size="13">优秀</text>
+  </g>
+
+  <g id="Advantages" filter="url(#shadow)">
+    <rect x="78" y="245" width="1284" height="480" rx="30" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="112" y="295" class="en violet tiny">01 / CORE ADVANTAGES</text><text x="112" y="340" class="cn white h2">六个动作，建立酒店口碑闭环</text>
+    <line x1="112" y1="378" x2="1328" y2="378" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <g class="cn">
+      <g id="A1"><rect x="112" y="410" width="365" height="118" rx="18" fill="#FFFFFF" fill-opacity=".56"/><rect x="112" y="410" width="5" height="118" rx="2.5" fill="#158CFF"/><text x="138" y="446" class="en violet bold" font-size="14">01</text><text x="188" y="447" class="white h3">拦截线上差评</text><text x="188" y="480" class="muted body">店内即时化解客诉，避免客源流失</text></g>
+      <g id="A2"><rect x="510" y="410" width="365" height="118" rx="18" fill="#FFFFFF" fill-opacity=".56"/><rect x="510" y="410" width="5" height="118" rx="2.5" fill="#70F0E2"/><text x="536" y="446" class="en cyan bold" font-size="14">02</text><text x="586" y="447" class="white h3">高效客诉闭环</text><text x="586" y="480" class="muted body">标准化工单流转，降本提升复购</text></g>
+      <g id="A3"><rect x="908" y="410" width="420" height="118" rx="18" fill="url(#violet)"/><text x="934" y="446" class="en white bold" font-size="14">03</text><text x="984" y="447" class="white h3">数据驱动优化</text><text x="984" y="480" fill="#E9E5FF" class="body">聚合服务问题，精准整改软硬件</text><circle cx="1286" cy="453" r="16" fill="#FFFFFF" fill-opacity=".17"/><text x="1286" y="459" text-anchor="middle" class="white">↗</text></g>
+      <g id="A4"><rect x="112" y="558" width="365" height="118" rx="18" fill="#FFFFFF" fill-opacity=".56"/><rect x="112" y="558" width="5" height="118" rx="2.5" fill="#70F0E2"/><text x="138" y="594" class="en cyan bold" font-size="14">04</text><text x="188" y="595" class="white h3">全渠道收反馈</text><text x="188" y="628" class="muted body">统一采集所有客群真实体验</text></g>
+      <g id="A5"><rect x="510" y="558" width="365" height="118" rx="18" fill="#FFFFFF" fill-opacity=".56"/><rect x="510" y="558" width="5" height="118" rx="2.5" fill="#158CFF"/><text x="536" y="594" class="en violet bold" font-size="14">05</text><text x="586" y="595" class="white h3">塑造优质口碑</text><text x="586" y="628" class="muted body">主动倾听顾客，打造差异化品牌</text></g>
+      <g id="A6"><rect x="908" y="558" width="420" height="118" rx="18" fill="#FFFFFF" fill-opacity=".56"/><rect x="908" y="558" width="5" height="118" rx="2.5" fill="#70F0E2"/><text x="934" y="594" class="en cyan bold" font-size="14">06</text><text x="984" y="595" class="white h3">轻量品质管控</text><text x="984" y="628" class="muted body">可视化投诉数据，辅助考核培训</text></g>
+    </g>
+  </g>
+
+  <g id="Action"><rect x="520" y="758" width="400" height="58" rx="18" fill="url(#cyan)"/><text x="720" y="794" text-anchor="middle" class="cn" fill="#0D1830" font-size="16" font-weight="600">生成酒店吐槽码　→</text></g>
+
+  <g id="CapabilityBoard">
+    <rect x="78" y="858" width="1284" height="250" rx="28" fill="#FFFFFF" fill-opacity=".58" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <line x1="720" y1="890" x2="720" y2="1076" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <text x="112" y="906" class="en cyan tiny">VALUE-ADDED</text><text x="112" y="944" class="cn white h2">增值功能</text>
+    <text x="754" y="906" class="en violet tiny">COMING NEXT</text><text x="754" y="944" class="cn white h2">更多能力</text><text x="1298" y="941" text-anchor="end" class="cn muted" font-size="11">持续更新 · 敬请期待</text>
+    <g class="cn">
+      <circle cx="118" cy="980" r="4" fill="#70F0E2"/><text x="136" y="985" class="white bold body">多媒体举证反馈</text><text x="300" y="985" class="muted body">录音、图片、视频留存问题现场</text>
+      <circle cx="118" cy="1022" r="4" fill="#70F0E2"/><text x="136" y="1027" class="white bold body">订单信息自动关联</text><text x="300" y="1027" class="muted body">同步房号与订单号，快速定位工单</text>
+      <circle cx="118" cy="1064" r="4" fill="#70F0E2"/><text x="136" y="1069" class="white bold body">紧急分级与消息推送</text><text x="300" y="1069" class="muted body">高风险优先，多角色同步触达</text>
+      <circle cx="760" cy="980" r="4" fill="#158CFF"/><text x="778" y="985" class="white bold body">宾客标签画像</text><text x="922" y="985" class="muted body">整合客源、会员、入住与投诉数据</text>
+      <circle cx="760" cy="1022" r="4" fill="#158CFF"/><text x="778" y="1027" class="white bold body">智能分岗派单</text><text x="922" y="1027" class="muted body">匹配岗位负责人，自动触达</text>
+      <circle cx="760" cy="1064" r="4" fill="#158CFF"/><text x="778" y="1069" class="white bold body">AI 情绪预警与报告</text><text x="922" y="1069" class="muted body">识别风险并生成门店优化建议</text>
+    </g>
+  </g>
+  <text x="78" y="1150" class="en muted tiny">TUCAO CODE · HOTEL REPUTATION SYSTEM</text><rect x="1220" y="1129" width="142" height="38" rx="19" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".15"/><text x="1291" y="1153" text-anchor="middle" class="cn white" font-size="12">申请开通服务</text>
+</svg>

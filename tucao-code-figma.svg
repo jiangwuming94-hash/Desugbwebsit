@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2440" viewBox="0 0 1440 2440">
+  <defs>
+    <linearGradient id="dash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1B2430"/><stop offset="1" stop-color="#111720"/></linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72F5C1" stop-opacity=".32"/><stop offset="1" stop-color="#72F5C1" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="26" stdDeviation="28" flood-opacity=".35"/></filter>
+    <style>
+      .cn{font-family:'PingFang SC','Noto Sans SC',sans-serif}.en{font-family:'DM Sans',Arial,sans-serif}.white{fill:#EEF5F2}.muted{fill:#8C98A7}.mint{fill:#72F5C1}.dark{fill:#10161B}.tiny{font-size:11px;letter-spacing:2px}.body{font-size:14px}.label{font-size:12px}.h1{font-size:68px;font-weight:600;letter-spacing:-3px}.h2{font-size:44px;font-weight:600;letter-spacing:-2px}.h3{font-size:20px;font-weight:600}.bold{font-weight:600}
+    </style>
+  </defs>
+
+  <rect width="1440" height="2440" fill="#0C1016"/>
+  <g id="Navigation">
+    <line x1="0" y1="82" x2="1440" y2="82" stroke="#29323E"/>
+    <rect x="72" y="25" width="32" height="32" rx="9" fill="none" stroke="#72F5C1"/>
+    <text x="88" y="48" text-anchor="middle" class="en mint bold" font-size="18">T</text>
+    <text x="117" y="49" class="cn white bold" font-size="19">吐槽码</text>
+    <text x="965" y="49" class="cn muted label">核心优势</text><text x="1055" y="49" class="cn muted label">产品能力</text><text x="1145" y="49" class="cn muted label">服务支持</text>
+    <rect x="1260" y="22" width="110" height="38" rx="19" fill="none" stroke="#3C4653"/><text x="1280" y="47" class="cn white label">预约演示</text><text x="1344" y="47" class="mint">↗</text>
+  </g>
+
+  <g id="Hero">
+    <line x1="75" y1="161" x2="99" y2="161" stroke="#72F5C1" stroke-width="2"/>
+    <text x="114" y="165" class="en muted tiny">HOTEL REPUTATION OS · 2026</text>
+    <text x="75" y="252" class="cn white h1">让每一次吐槽，</text>
+    <text x="75" y="332" class="cn white h1">都变成酒店的</text>
+    <text x="75" y="412" class="cn mint h1">增长线索。</text>
+    <text x="75" y="470" class="cn muted body">聚合住客真实反馈，自动分派服务工单，持续沉淀门店口碑资产。</text>
+    <text x="75" y="499" class="cn muted body">从发现问题到完成闭环，只需要一个二维码。</text>
+    <rect x="75" y="542" width="190" height="52" rx="9" fill="#72F5C1"/><text x="98" y="575" class="cn dark bold body">生成酒店吐槽码</text><text x="236" y="575" class="dark" font-size="20">→</text>
+    <rect x="280" y="542" width="150" height="52" rx="9" fill="none" stroke="#33404D"/><text x="311" y="575" class="cn white bold body">查看产品能力</text>
+    <text x="75" y="664" class="en white bold" font-size="30">86%</text><text x="75" y="692" class="cn muted label">客诉响应提速</text><line x1="205" y1="647" x2="205" y2="700" stroke="#29323E"/>
+    <text x="240" y="664" class="en white bold" font-size="30">3.2×</text><text x="240" y="692" class="cn muted label">复购转化提升</text><line x1="370" y1="647" x2="370" y2="700" stroke="#29323E"/>
+    <text x="405" y="664" class="en white bold" font-size="30">24h</text><text x="405" y="692" class="cn muted label">服务闭环追踪</text>
+
+    <g id="Dashboard" filter="url(#shadow)">
+      <rect x="660" y="144" width="690" height="570" rx="24" fill="url(#dash)" stroke="#35404C"/>
+      <text x="690" y="181" class="cn white label">品牌口碑中心</text><circle cx="1250" cy="176" r="4" fill="#72F5C1"/><text x="1262" y="181" class="cn muted" font-size="10">实时更新</text>
+      <text x="690" y="232" class="cn muted label">今日口碑指数</text><text x="690" y="302" class="en white bold" font-size="64">92.4</text><text x="845" y="297" class="en mint label">↗ 12.8%</text>
+      <circle cx="1230" cy="258" r="52" fill="none" stroke="#263B37" stroke-width="8"/><path d="M1230 206A52 52 0 1 1 1182 278" fill="none" stroke="#72F5C1" stroke-width="8" stroke-linecap="round"/><text x="1230" y="261" text-anchor="middle" class="cn white h3">优</text><text x="1230" y="280" text-anchor="middle" class="cn muted" font-size="9">综合评级</text>
+      <rect x="686" y="336" width="638" height="230" rx="16" fill="#0E141B" stroke="#26303A"/>
+      <text x="710" y="370" class="cn white label">近 7 日正向反馈</text><text x="1278" y="370" text-anchor="end" class="en mint label">+18.6%</text>
+      <path d="M710 414H1298M710 462H1298M710 510H1298" stroke="#26303A"/>
+      <path d="M710 518C780 485 812 500 870 465S968 480 1025 438S1134 445 1192 403S1260 414 1298 386V535H710Z" fill="url(#chart)"/>
+      <path d="M710 518C780 485 812 500 870 465S968 480 1025 438S1134 445 1192 403S1260 414 1298 386" fill="none" stroke="#72F5C1" stroke-width="3"/>
+      <circle cx="1298" cy="386" r="6" fill="#72F5C1" stroke="#0E141B" stroke-width="4"/>
+      <text x="710" y="553" class="cn muted" font-size="9">周一</text><text x="800" y="553" class="cn muted" font-size="9">周二</text><text x="894" y="553" class="cn muted" font-size="9">周三</text><text x="988" y="553" class="cn muted" font-size="9">周四</text><text x="1082" y="553" class="cn muted" font-size="9">周五</text><text x="1176" y="553" class="cn muted" font-size="9">周六</text><text x="1272" y="553" class="cn muted" font-size="9">周日</text>
+      <rect x="686" y="584" width="306" height="96" rx="13" fill="#171F29" stroke="#293440"/><rect x="705" y="611" width="40" height="40" rx="10" fill="#FF7567"/><text x="725" y="638" text-anchor="middle" class="dark bold">!</text><text x="760" y="622" class="cn white bold label">高风险客诉</text><text x="760" y="647" class="cn muted" font-size="10">3 条待优先处理</text>
+      <rect x="1008" y="584" width="316" height="96" rx="13" fill="#171F29" stroke="#293440"/><rect x="1027" y="611" width="40" height="40" rx="10" fill="#72F5C1"/><text x="1047" y="638" text-anchor="middle" class="dark bold">✓</text><text x="1082" y="622" class="cn white bold label">今日已闭环</text><text x="1082" y="647" class="cn muted" font-size="10">28 个服务工单</text>
+      <rect x="1164" y="218" width="214" height="114" rx="14" fill="#F1F5F2"/><text x="1182" y="244" class="cn muted" font-size="9">新反馈</text><text x="1182" y="271" class="cn dark bold" font-size="11">房间隔音很好，服务响应很快</text><text x="1182" y="301" class="cn muted" font-size="9">刚刚 · 1208 房</text>
+    </g>
+  </g>
+
+  <g id="Advantages">
+    <rect y="790" width="1440" height="850" fill="#F0F3EF"/>
+    <line x1="75" y1="895" x2="99" y2="895" stroke="#167C61" stroke-width="2"/><text x="114" y="899" class="en" fill="#5E6C68" font-size="11" letter-spacing="2">WHY TUCAO CODE</text>
+    <text x="75" y="970" class="cn dark h2">六个关键动作，</text><text x="75" y="1028" class="cn dark h2">守住每一家门店的口碑。</text>
+    <text x="1100" y="975" class="cn" fill="#65706E" font-size="13">不再让问题散落在不同渠道。</text><text x="1100" y="1002" class="cn" fill="#65706E" font-size="13">一套流程，贯通反馈、协作与复盘。</text>
+    <g id="AdvantageCards" class="cn">
+      <path d="M75 1100H1365M75 1335H1365M75 1570H1365M75 1100V1570M505 1100V1570M935 1100V1570M1365 1100V1570" stroke="#CBD2CF" fill="none"/>
+      <rect x="935" y="1100" width="430" height="235" fill="#72F5C1"/>
+      <text x="99" y="1131" fill="#74807C" font-size="11">01</text><text x="465" y="1132" class="dark" font-size="27">↘</text><text x="99" y="1265" class="dark h3">拦截线上差评</text><text x="99" y="1295" fill="#66716E" font-size="12">店内即时化解客诉，把负面体验留在解决现场。</text>
+      <text x="529" y="1131" fill="#74807C" font-size="11">02</text><text x="899" y="1132" class="dark" font-size="27">↗</text><text x="529" y="1265" class="dark h3">高效客诉闭环</text><text x="529" y="1295" fill="#66716E" font-size="12">标准化工单与责任流转，缩短响应和复盘路径。</text>
+      <text x="959" y="1131" fill="#395F53" font-size="11">03</text><text x="1329" y="1132" class="dark" font-size="27">⌁</text><text x="959" y="1265" class="dark h3">数据驱动优化</text><text x="959" y="1295" fill="#395F53" font-size="12">聚合服务问题，精准定位需要升级的软硬件。</text>
+      <text x="99" y="1366" fill="#74807C" font-size="11">04</text><text x="465" y="1367" class="dark" font-size="27">◎</text><text x="99" y="1500" class="dark h3">全渠道收反馈</text><text x="99" y="1530" fill="#66716E" font-size="12">统一收集文字、语音、图片与视频真实体验。</text>
+      <text x="529" y="1366" fill="#74807C" font-size="11">05</text><text x="899" y="1367" class="dark" font-size="27">✦</text><text x="529" y="1500" class="dark h3">塑造优质口碑</text><text x="529" y="1530" fill="#66716E" font-size="12">主动倾听顾客，打造可感知的差异化服务品牌。</text>
+      <text x="959" y="1366" fill="#74807C" font-size="11">06</text><text x="1329" y="1367" class="dark" font-size="27">▦</text><text x="959" y="1500" class="dark h3">轻量品质管控</text><text x="959" y="1530" fill="#66716E" font-size="12">可视化投诉数据，为岗位考核与培训提供依据。</text>
+    </g>
+  </g>
+
+  <g id="Features">
+    <line x1="75" y1="1736" x2="99" y2="1736" stroke="#72F5C1" stroke-width="2"/><text x="114" y="1740" class="en muted tiny">ONE CODE, FULL LOOP</text>
+    <text x="75" y="1815" class="cn white h2">从一条反馈，</text><text x="75" y="1872" class="cn white h2">到一次完整服务闭环。</text>
+    <text x="75" y="1922" class="cn muted body">围绕真实服务场景设计的能力组合，</text><text x="75" y="1948" class="cn muted body">开箱即用，也能随业务持续生长。</text>
+    <rect x="75" y="1990" width="210" height="52" rx="9" fill="#72F5C1"/><text x="96" y="2023" class="cn dark bold body">申请开通增值功能</text><text x="256" y="2023" class="dark" font-size="20">→</text>
+    <rect x="500" y="1720" width="865" height="560" rx="20" fill="#111720" stroke="#29323E"/>
+    <rect x="500" y="1720" width="865" height="70" rx="20" fill="#171E27"/><rect x="500" y="1770" width="865" height="20" fill="#171E27"/>
+    <text x="530" y="1763" class="cn mint bold body">当前可用</text><text x="1327" y="1763" text-anchor="end" class="cn muted" font-size="11">持续进化中</text>
+    <line x1="932" y1="1790" x2="932" y2="2280" stroke="#29323E"/>
+    <path d="M500 1912H1365M500 2035H1365M500 2158H1365" stroke="#29323E"/>
+    <g class="cn">
+      <text x="530" y="1833" class="mint" font-size="10">01</text><text x="572" y="1835" class="white bold body">多媒体举证反馈</text><text x="572" y="1865" class="muted" font-size="11">上传录音、图片、视频，保留问题现场。</text>
+      <text x="530" y="1956" class="mint" font-size="10">02</text><text x="572" y="1958" class="white bold body">订单信息自动关联</text><text x="572" y="1988" class="muted" font-size="11">同步房号、订单号，快速定位客房工单。</text>
+      <text x="530" y="2079" class="mint" font-size="10">03</text><text x="572" y="2081" class="white bold body">宾客基础信息展示</text><text x="572" y="2111" class="muted" font-size="11">自动展示姓名、电话与历史回访信息。</text>
+      <text x="530" y="2202" class="mint" font-size="10">04</text><text x="572" y="2204" class="white bold body">客诉紧急分级标签</text><text x="572" y="2234" class="muted" font-size="11">轻重缓急自动识别，高风险工单优先。</text>
+      <text x="962" y="1833" class="mint" font-size="10">05</text><text x="1004" y="1835" class="white bold body">宾客标签画像</text><text x="1004" y="1865" class="muted" font-size="11">整合客源、会员、入住与投诉数据。</text>
+      <text x="962" y="1956" class="mint" font-size="10">06</text><text x="1004" y="1958" class="white bold body">智能分岗派单</text><text x="1004" y="1988" class="muted" font-size="11">匹配岗位负责人，多角色同步触达。</text>
+      <text x="962" y="2079" class="mint" font-size="10">07</text><text x="1004" y="2081" class="white bold body">AI 情绪识别预警</text><text x="1004" y="2111" class="muted" font-size="11">识别情绪波动，提前发现潜在风险。</text>
+      <text x="962" y="2202" class="mint" font-size="10">08</text><text x="1004" y="2204" class="white bold body">AI 数据解读报告</text><text x="1004" y="2234" class="muted" font-size="11">自动生成趋势洞察与门店优化建议。</text>
+    </g>
+  </g>
+
+  <g id="FooterCTA">
+    <rect x="45" y="2320" width="1350" height="90" rx="18" fill="#72F5C1"/>
+    <text x="78" y="2355" class="en dark tiny">READY TO START?</text><text x="78" y="2386" class="cn dark bold" font-size="24">把住客的声音，变成品牌增长的回声。</text>
+    <rect x="1170" y="2337" width="190" height="56" rx="28" fill="#10161B"/><text x="1200" y="2372" class="cn white body">预约产品演示</text><text x="1325" y="2372" class="mint" font-size="20">↗</text>
+  </g>
+</svg>
